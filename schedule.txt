@@ -74,12 +74,12 @@
 
 // 第17戦 Singapore GP
 10/9 21:30 Singapore GP スプリント予選
-10/10 18:00 Singapore GP スプリント
+10/10 18:00 Singapore GP スプリント (VER (39:48.162)・HAM (0:02.591)・LEC (0:16.871))
 10/10 22:00 Singapore GP 予選 (VER (1:31.373)・LEC (1:31.427)・HAM (1:31.496))
 10/11 21:00 Singapore GP 決勝 (VER (102:00.785)・LEC (0:07.335)・ANT (0:24.573))
 
 // 第18戦 United States GP
-10/25 6:00 United States GP 予選
+10/25 6:00 United States GP 予選 (ANT (1:34.035)・VER (1:34.214)・HAD (1:34.250))
 10/26 5:00 United States GP 決勝 (ANT (95:16.650)・LEC (0:13.078)・VER (0:17.485))
 
 // 第19戦 Mexico City GP
@@ -87,7 +87,7 @@
 11/2 5:00 Mexico City GP 決勝 (VER (140:28.772)・HAM (0:00.799)・ANT (0:04.006))
 
 // 第20戦 São Paulo GP
-11/8 3:00 São Paulo GP 予選 (NOR (1:27.470)・RUS (1:27.674)・ANT (1:28.095))
+11/8 3:00 São Paulo GP 予選
 11/9 2:00 São Paulo GP 決勝 (NOR (95:23.504)・VER (0:14.602)・HAD (0:24.485))
 
 // 第21戦 Las Vegas GP
@@ -95,7 +95,7 @@
 11/22 13:00 Las Vegas GP 決勝 (VER (87:39.624)・NOR (0:00.639)・PIA (0:01.529))
 
 // 第22戦 Qatar GP
-11/29 3:00 Qatar GP 予選 (RUS (No Time)・ANT (No Time)・NOR (No Time))
+11/29 3:00 Qatar GP 予選 (RUS (1:21.695)・ANT (1:21.823)・NOR (1:22.175))
 11/30 1:00 Qatar GP 決勝 (ANT (83:58.209)・RUS (0:31.476)・PIA (0:33.017))
 
 // 第23戦 Abu Dhabi GP
