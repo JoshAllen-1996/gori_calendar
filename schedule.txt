@@ -39,8 +39,8 @@
 // 第9戦 British GP
 7/4 0:30 British GP スプリント予選
 7/4 20:00 British GP スプリント (ANT (26:12.129)・HAM (0:02.745)・NOR (0:09.783))
-7/5 0:00 British GP 予選
-7/5 23:00 British GP 決勝
+7/5 0:00 British GP 予選 (ANT (1:28.111)・LEC (1:28.286)・HAM (1:28.458))
+7/5 23:00 British GP 決勝 (LEC (87:11.335)・RUS (0:00.427)・HAM (0:00.772))
 
 // 第10戦 Belgian GP
 7/18 23:00 Belgian GP 予選
@@ -95,7 +95,7 @@
 11/22 13:00 Las Vegas GP 決勝 (VER (87:39.624)・NOR (0:00.639)・PIA (0:01.529))
 
 // 第22戦 Qatar GP
-11/29 3:00 Qatar GP 予選 (RUS (1:21.695)・ANT (1:21.823)・NOR (1:22.175))
+11/29 3:00 Qatar GP 予選
 11/30 1:00 Qatar GP 決勝 (ANT (83:58.209)・RUS (0:31.476)・PIA (0:33.017))
 
 // 第23戦 Abu Dhabi GP
